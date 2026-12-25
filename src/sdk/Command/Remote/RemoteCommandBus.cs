@@ -29,7 +29,7 @@ namespace CQRS.Mediatr.Lite
         /// </summary>
         /// <typeparam name="TCommandResult">Type of the response from executing the command</typeparam>
         /// <param name="command" cref="Command{CommandResult}">Command being sent for execution</param>
-        /// <returns>Command Resut</returns>
+        /// <returns>Command Result</returns>
         public Task<object> Send(string commandName, string serializedCommand)
         {
             if (!_commands.ContainsKey(commandName.ToLowerInvariant()))

@@ -8,7 +8,7 @@ namespace CQRS.Mediatr.Lite
     public abstract class CommandResult
     {
         /// <summary>
-        /// Is the command executed sucessfully
+        /// Is the command executed successfully
         /// </summary>
         public bool IsSuccesfull { get; protected set; }
 
@@ -20,7 +20,7 @@ namespace CQRS.Mediatr.Lite
         public DateTime ExecutedAt { get; set; }
 
         /// <summary>
-        /// How long did it take for process the commmand
+        /// How long did it take to process the command
         /// </summary>
         public TimeSpan TimeTaken { get; set; }
 

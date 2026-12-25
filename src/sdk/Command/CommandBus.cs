@@ -25,7 +25,7 @@ namespace CQRS.Mediatr.Lite
         /// </summary>
         /// <typeparam name="TCommandResult">Type of the response from executing the command</typeparam>
         /// <param name="command" cref="Command{CommandResult}">Command being sent for execution</param>
-        /// <returns>Command Resut</returns>
+        /// <returns>Command Result</returns>
         public Task<TCommandResult> Send<TCommandResult>(Command<TCommandResult> command) where TCommandResult : CommandResult
         {
             var commandType = command.GetType();
